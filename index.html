@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wilfrid Laurier Course Graph</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="hero__content">
+          <p class="eyebrow">Wilfrid Laurier University · 2025/26</p>
+          <h1>Course prerequisite constellation</h1>
+          <p class="lead">
+            Explore how Computer Science (CP) and Psychology (PS) courses build on one
+            another. Hover a node to reveal the title, and tap to open the official
+            academic calendar entry in a new tab.
+          </p>
+        </div>
+        <div class="hero__meta">
+          <div>
+            <span class="meta__label">Courses</span>
+            <span class="meta__value" id="course-count">30</span>
+          </div>
+          <div>
+            <span class="meta__label">Connections</span>
+            <span class="meta__value" id="edge-count">0</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="graph-card">
+        <div class="graph-header">
+          <h2>Prerequisite flow</h2>
+          <p>Nodes are aligned by dependency depth, similar to a neural network diagram.</p>
+        </div>
+        <div class="graph-legend" aria-label="Legend for course colors">
+          <span><span class="swatch swatch--cp" aria-hidden="true"></span>Computer Science (CP)</span>
+          <span><span class="swatch swatch--ps" aria-hidden="true"></span>Psychology (PS)</span>
+          <span><span class="swatch swatch--ma" aria-hidden="true"></span>Mathematics (MA)</span>
+          <span><span class="swatch swatch--ghost" aria-hidden="true"></span>Inferred prerequisite</span>
+        </div>
+        <div id="graph-container">
+          <svg id="course-graph" role="img" aria-label="Directed graph of course prerequisites"></svg>
+        </div>
+      </section>
+    </main>
+
+    <div id="tooltip" role="tooltip" aria-hidden="true"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
