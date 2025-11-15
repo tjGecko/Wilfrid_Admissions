@@ -1,0 +1,225 @@
+{
+  "source": "Wilfrid Laurier University Undergraduate Academic Calendar 2025/2026",
+  "calendar_url": "https://academic-calendar.wlu.ca/index.php?cal=1&y=92",
+  "generated_at": "2025-11-15T17:47:57.231255Z",
+  "courses": [
+    {
+      "course_code": "CP104",
+      "title": "Introduction to Programming",
+      "credits": 0.5,
+      "prerequisites": "None",
+      "exclusions": "CP103",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76411&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP164",
+      "title": "Data Structures I",
+      "credits": 0.5,
+      "prerequisites": "CP104",
+      "exclusions": "CP114",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76412&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP213",
+      "title": "Introduction to Object-Oriented Programming",
+      "credits": 0.5,
+      "prerequisites": "CP164 (or CP114)",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76414&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP214",
+      "title": "Discrete Structures for Computer Science",
+      "credits": 0.5,
+      "prerequisites": "None listed",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76461&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP216",
+      "title": "Introduction to Microprocessors",
+      "credits": 0.5,
+      "prerequisites": "CP102, CP103 (or CP120/CP120) and CP104 (or CP114)",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76415&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP220",
+      "title": "Digital Electronics",
+      "credits": 0.5,
+      "prerequisites": "None listed",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76413&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP264",
+      "title": "Data Structures II",
+      "credits": 0.5,
+      "prerequisites": "CP164",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76451&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP312",
+      "title": "Algorithm Design and Analysis I",
+      "credits": 0.5,
+      "prerequisites": "CP214 and CP264",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76416&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP317",
+      "title": "Software Engineering",
+      "credits": 0.5,
+      "prerequisites": "CP213",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76419&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP363",
+      "title": "Database I",
+      "credits": 0.5,
+      "prerequisites": "CP264",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76420&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP372",
+      "title": "Computer Networks",
+      "credits": 0.5,
+      "prerequisites": "CP264",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76422&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "CP386",
+      "title": "Operating Systems",
+      "credits": 0.5,
+      "prerequisites": "CP316",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76431&cal=1&d=3118&s=1152&y=92"
+    },
+    {
+      "course_code": "MA102",
+      "title": "Introduction to Functions and Differential Calculus",
+      "credits": 0.5,
+      "prerequisites": "Completion of Calculus Preparation Evaluation (CPE) and 12U Advanced Functions",
+      "exclusions": "MA100, MA101, MA103, MA110*, MA129",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76528&cal=1&d=3120&s=1152&y=92"
+    },
+    {
+      "course_code": "MA103",
+      "title": "Calculus I",
+      "credits": 0.5,
+      "prerequisites": "One of (MA102); or (minimum 75% on CPE and one of MA100, MA129, Grade 12 Calculus); or (registration in Laurier internal BBA double degree program)",
+      "exclusions": "MA101, MA110*",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76526&cal=1&d=3120&s=1152&y=92"
+    },
+    {
+      "course_code": "MA122",
+      "title": "Introductory Linear Algebra",
+      "credits": 0.5,
+      "prerequisites": "None",
+      "exclusions": "MA123",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76530&cal=1&d=3120&s=1152&y=92"
+    },
+    {
+      "course_code": "MA123",
+      "title": "Introductory Linear Algebra with Applications",
+      "credits": 0.5,
+      "prerequisites": "None",
+      "exclusions": "MA122",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76599&cal=1&d=3120&s=1152&y=92"
+    },
+    {
+      "course_code": "PS101",
+      "title": "Introduction to Psychology I",
+      "credits": 0.5,
+      "prerequisites": "None",
+      "exclusions": "PS100*",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76226&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS102",
+      "title": "Introduction to Psychology II",
+      "credits": 0.5,
+      "prerequisites": "None",
+      "exclusions": "PS100*",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76276&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS260",
+      "title": "Introduction to Cognitive Psychology",
+      "credits": 0.5,
+      "prerequisites": "PS101 or PS102",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76229&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS262",
+      "title": "Introduction to Perception",
+      "credits": 0.5,
+      "prerequisites": "PS101 or PS102",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76231&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS263",
+      "title": "Behavioural Neuroscience",
+      "credits": 0.5,
+      "prerequisites": "PS101 or PS102",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76232&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS270",
+      "title": "Social Psychology",
+      "credits": 0.5,
+      "prerequisites": "PS101 or PS102",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76234&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS275",
+      "title": "Introduction to Developmental Psychology: Infancy and Childhood",
+      "credits": 0.5,
+      "prerequisites": "PS101 or PS102",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76237&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS276",
+      "title": "Introduction to Developmental Psychology: Adolescence and Young Adulthood",
+      "credits": 0.5,
+      "prerequisites": "PS101 or PS102",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76238&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS295",
+      "title": "Introduction to Research Methods",
+      "credits": 0.5,
+      "prerequisites": "PS101 or PS102",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76246&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS296",
+      "title": "Introduction to Statistics",
+      "credits": 0.5,
+      "prerequisites": "PS101 or PS102",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76247&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS367",
+      "title": "Research in Cognitive Neuroscience",
+      "credits": 0.5,
+      "prerequisites": "PS260, PS263, PS295",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76280&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS394",
+      "title": "Linear Models",
+      "credits": 0.5,
+      "prerequisites": "PS296",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76261&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS395",
+      "title": "Analysis of Variance",
+      "credits": 0.5,
+      "prerequisites": "PS296",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76260&cal=1&d=3115&s=1152&y=92"
+    },
+    {
+      "course_code": "PS467",
+      "title": "Seminar in Cognitive Neuroscience",
+      "credits": 0.5,
+      "prerequisites": "PS360 or PS362 or PS363 or PS367",
+      "url": "https://academic-calendar.wlu.ca/course.php?c=76281&cal=1&d=3115&s=1152&y=92"
+    }
+  ]
+}
